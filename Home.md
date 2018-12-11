@@ -2,7 +2,7 @@ Welcome to the spark-course-assignemnts wiki!
 
 ssh -i ~/.ssh/my_key.pem hadoop@ec2-3-80-185-78.compute-1.amazonaws.com
 
-`
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <foxyproxy>
     <proxies>
@@ -20,7 +20,7 @@ ssh -i ~/.ssh/my_key.pem hadoop@ec2-3-80-185-78.compute-1.amazonaws.com
         </proxy>
     </proxies>
 </foxyproxy>
-`
+```
 
 `val categories = spark.read.json("/data/categories_single_line.json")
     .select($"id", $"kind", $"snippet.assignable", $"snippet.channelId", $"snippet.title".as("category_name"));
