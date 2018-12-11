@@ -5,7 +5,7 @@ ssh -i ~/.ssh/my_key.pem hadoop@ec2-3-80-185-78.compute-1.amazonaws.com
 ```
 
 ```bash
-ssh -ND 8157 -i ~/.ssh/ivo-grassroots.pem hadoop@ec2-3-80-185-78.compute-1.amazonaws.com
+ssh -ND 8157 -i ~/.ssh/my_key.pem hadoop@ec2-3-80-185-78.compute-1.amazonaws.com
 ```
 
 ```xml
