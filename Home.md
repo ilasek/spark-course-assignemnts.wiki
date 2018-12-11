@@ -1,6 +1,12 @@
 Welcome to the spark-course-assignemnts wiki!
 
+```bash
 ssh -i ~/.ssh/my_key.pem hadoop@ec2-3-80-185-78.compute-1.amazonaws.com
+```
+
+```bash
+ssh -ND 8157 -i ~/.ssh/ivo-grassroots.pem hadoop@ec2-3-80-185-78.compute-1.amazonaws.com
+```
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
